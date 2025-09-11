@@ -1,7 +1,7 @@
 
 import React, { useEffect, useRef } from "react";
 import pdf from '../pdf/SANJEEV KUMAR SRIVASTWA (2).pdf';
-import images from '../components/images/hero/hero.avif'
+import images from '../components/images/logo/hero.png'
 import Typed from 'typed.js';
 
 const Home = () => {
