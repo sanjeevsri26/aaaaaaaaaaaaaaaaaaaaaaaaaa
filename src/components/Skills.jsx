@@ -1,11 +1,11 @@
 import React from "react";
 
-import images1 from '../components/images/skills/css.png';
-import images2 from '../components/images/skills/react.png';
-import images3 from '../components/images/skills/firebase.png';
-import images4 from '../components/images/skills/html.png';
-import images5 from '../components/images/skills/node.png';
-import images6 from '../components/images/skills/javascript.png';
+import images1 from '../components/Images/skills/css.png';
+import images2 from '../components/Images/skills/react.png';
+import images3 from '../components/Images/skills/firebase.png';
+import images4 from '../components/Images/skills/html.png';
+import images5 from '../components/Images/skills/node.png';
+import images6 from '../components/Images/skills/javascript.png';
 
 const Skills = () => {
   return (
