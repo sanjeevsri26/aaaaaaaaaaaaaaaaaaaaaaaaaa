@@ -9,6 +9,8 @@ import Contact from './components/Contact';
 import Aos from "aos";
 import "aos/dist/aos.css";
 import { useEffect } from 'react';
+import Sidebar from './components/Sidebar';
+import Certificates from './components/Certificate';
 
 function App() {
    useEffect(() =>{
@@ -20,10 +22,12 @@ function App() {
   return (
     <>
       <Navbar />
+      <Sidebar />
       <Home />
       <Experience />
       <Skills />
       <Projects />
+      <Certificates />
       <Contact />
 
    
